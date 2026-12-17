@@ -2,6 +2,12 @@
 
 Eight short Python lessons run Git commands and display their output. [common.py](common.py) calls Git in the current working directory, so the folder you run a lesson from determines which repository it affects.
 
+## Illustrated walkthrough
+
+[![See what changes when you stage a file](docs/walkthrough.gif)](https://raw.githubusercontent.com/adithybommanahalli-ui/python-git-demo/main/docs/walkthrough.mp4)
+
+[Download the 12-second video with sound (MP4)](https://raw.githubusercontent.com/adithybommanahalli-ui/python-git-demo/main/docs/walkthrough.mp4)
+
 ## Start with a disposable repository
 
 Install Python 3 and Git. In Git Bash, start at the root of this checkout and run the following commands. They create a fresh temporary directory and copy the lessons into it.
